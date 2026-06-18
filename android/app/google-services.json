@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828367092226",
+    "project_id": "apps-project-fe72c",
+    "storage_bucket": "apps-project-fe72c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828367092226:android:6c911f3e4e5017dc68451b",
+        "android_client_info": {
+          "package_name": "com.example.optic_sketch_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3uI_PD6_6l3XdJAt6irk2z0NXnn5nYrA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
